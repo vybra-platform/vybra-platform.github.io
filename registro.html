@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="abierto" data-api="https://vybra.bravahouse.agency">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://vybra.bravahouse.agency; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VYBRA OPEN CASTING · Inscripción</title>
+<meta name="description" content="Inscripción gratuita para creadores de contenido mayores de 18 años. Sin mínimo de seguidores. Venezuela crea. VYBRA conecta.">
+<meta name="theme-color" content="#171329">
+<!-- Vista previa al compartir. Pendiente: dirección pública definitiva (hoy el staging es privado) e imagen oficial 1200 × 630. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_VE">
+<meta property="og:site_name" content="VYBRA">
+<meta property="og:title" content="VYBRA OPEN CASTING · No necesitas permiso para crear">
+<meta property="og:description" content="Inscripción gratuita y sin mínimo de seguidores para creadores de contenido. Venezuela crea. VYBRA conecta.">
+<meta property="og:image" content="https://casting.bravahouse.agency/marca/VYBRA_02_principal_oscuro_presentacion.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1059">
+<meta property="og:image:alt" content="Logotipo de VYBRA sobre fondo Midnight">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/marca/VYBRA_06a_monograma_violeta.svg">
+<link rel="apple-touch-icon" href="/marca/VYBRA_06a_monograma_violeta_presentacion.png">
+<link rel="preload" href="/marca/fuentes/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/css/vybra.css">
+<script type="module" src="/js/registro.js"></script>
+<!-- Sin manifiesto: el formulario se llena una vez y no se instala. Solo activa la pantalla «Sin conexión». -->
+</head>
+<body class="registro">
+<a class="saltar" href="#inscripcion">Ir al formulario</a>
+<div class="demo-strip solo-demo">MODO DEMO · Solo datos ficticios · No es una convocatoria pública</div>
+
+<!-- Portada. Dos composiciones con el mismo sistema oficial: A (por defecto) y B (?portada=b). Textos preliminares. -->
+<header class="hero" id="portada" data-portada="a">
+  <div class="hero-inner">
+    <img class="logo logo-a" src="/marca/VYBRA_03b_digital_fondo_oscuro.svg" alt="VYBRA" width="150" height="30">
+    <img class="logo logo-b" src="/marca/VYBRA_02_principal_oscuro.svg" alt="VYBRA" width="130" height="26">
+    <div class="eyebrow" id="eyebrow">OPEN CASTING · INSCRIPCIÓN</div>
+    <h1 id="titular">No necesitas permiso para crear.</h1>
+    <p class="claim">Venezuela crea. VYBRA conecta.</p>
+    <p class="lead">VYBRA es una comunidad que conecta a creadores de contenido con marcas. Con OPEN CASTING queremos conocerte, empieces hoy o lleves años creando.</p>
+    <div class="cta-row">
+      <a class="btn cta" href="#inscripcion" id="cta">Quiero inscribirme</a>
+      <span class="cta-note">Gratis · Sin mínimo de seguidores · 3 pasos, unos 3 minutos</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+  <section class="claves" aria-label="Sobre la convocatoria">
+    <article class="clave">
+      <h2>¿Para quién es?</h2>
+      <p>Para creadoras y creadores <b>mayores de 18 años</b>, de cualquier edad adulta, ciudad, nicho y nivel de experiencia: UGC, con audiencia o mixtos. Si estás empezando, también es para ti, aunque todavía no tengas publicaciones.</p>
+    </article>
+    <article class="clave">
+      <h2>¿Qué pasa después?</h2>
+      <ol>
+        <li>Te inscribes y recibes tu código.</li>
+        <li>El equipo de VYBRA revisa cada perfil de forma personal.</li>
+        <li>Si tu perfil encaja con una oportunidad, te contactamos.</li>
+      </ol>
+    </article>
+    <article class="clave">
+      <h2>Lo importante</h2>
+      <ul>
+        <li>Inscripción gratuita.</li>
+        <li>Sin mínimo de seguidores.</li>
+        <li>Inscribirte no garantiza verificación ni contratación.</li>
+      </ul>
+    </article>
+  </section>
+
+  <aside class="notice solo-demo"><b>Versión de prueba:</b> usa solo perfiles inventados y un correo terminado en <span class="mono">@example.com</span>. Antes de publicarlo faltan el aviso de privacidad y las condiciones revisados legalmente.</aside>
+
+  <div class="panel-card" id="inscripcion" tabindex="-1">
+    <div class="alert ok hidden" id="borradorAviso" role="status"><span>Recuperamos lo que habías escrito en esta pestaña.</span> <button type="button" class="ghost" id="borradorDescartar">Empezar de cero</button></div>
+    <div class="top"><span id="stepLabel">Paso 1 de 3</span><span id="stepName">Tú</span></div>
+    <div class="progress" id="progreso" role="progressbar" aria-label="Avance de la inscripción" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-valuetext="Paso 1 de 3: Tú"><div class="bar" id="bar"></div></div>
+    <p class="sr-only" id="anuncio" aria-live="polite"></p>
+    <form id="form" novalidate>
+      <section class="step active" data-name="Tú">
+        <h2 tabindex="-1">Primero, queremos conocerte</h2>
+        <p class="intro">Cuéntanos quién eres y desde dónde creas.</p>
+        <div class="fields">
+          <label class="field" data-f="nombre">Nombre y apellido <span class="required" aria-hidden="true">*</span><input name="nombre" required maxlength="120" autocomplete="name" autocapitalize="words" placeholder="Tu nombre y apellido"></label>
+          <label class="field" data-f="artistico">Nombre artístico<input name="artistico" maxlength="80" autocomplete="nickname" placeholder="Opcional"></label>
+          <label class="field" data-f="pais">País de residencia <span class="required" aria-hidden="true">*</span><input name="pais" required list="dl-paises" autocomplete="country-name" placeholder="Ej. Venezuela"></label>
+          <label class="field" data-f="estado">Estado / provincia <span class="required" aria-hidden="true" id="estadoObligatorio">*</span><input name="estado" list="dl-estados" autocomplete="address-level1" placeholder="Ej. Miranda"><span class="hint">Obligatorio en Venezuela y Colombia.</span></label>
+          <label class="field" data-f="ciudad">Ciudad <span class="required" aria-hidden="true">*</span><input name="ciudad" required list="dl-ciudades" autocomplete="address-level2" placeholder="Ej. Caracas"></label>
+          <label class="field" data-f="correo">Correo electrónico <span class="required" aria-hidden="true">*</span><input name="correo" type="email" required autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="nombre@correo.com"><span class="hint solo-demo">DEMO: solo se aceptan correos ficticios @example.com.</span></label>
+          <label class="field" data-f="whatsapp">WhatsApp <span class="required" aria-hidden="true">*</span><input name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="0412 123 4567"><span class="hint">Escríbelo como lo usas. Si no es de Venezuela, empieza con + y el código de tu país. Solo lo usaremos para tu candidatura.</span></label>
+          <div class="group" data-f="mayor" role="group" aria-labelledby="g-mayor"><div class="glabel" id="g-mayor">¿Eres mayor de edad? <span class="required" aria-hidden="true">*</span></div>
+            <div class="options"><label class="choice"><input type="radio" name="mayor" value="Sí"> Sí</label><label class="choice"><input type="radio" name="mayor" value="No"> No</label></div>
+            <span class="hint">En esta primera edición, solo se tramitan solicitudes de mayores de 18 años.</span></div>
+        </div>
+      </section>
+      <section class="step" data-name="Tu contenido">
+        <h2 tabindex="-1">Tu contenido</h2>
+        <p class="intro">No importa el tamaño de tu comunidad. Cuéntanos qué creas y dónde podemos verlo.</p>
+        <div class="fields">
+          <div class="group" data-f="tipo" role="radiogroup" aria-labelledby="g-tipo"><div class="glabel" id="g-tipo">¿Cómo te identificas? <span class="required" aria-hidden="true">*</span></div><div class="options" data-radios="tipo"></div>
+            <ul class="ayuda-tipos">
+              <li><b>UGC:</b> creas videos o fotos para que las marcas los usen en sus redes. No necesitas seguidores.</li>
+              <li><b>Creador con audiencia:</b> publicas en tus redes para tu comunidad.</li>
+              <li><b>Mixto:</b> haces ambas cosas. Si no lo tienes claro, elige "No estoy seguro".</li>
+            </ul></div>
+          <label class="field" data-f="instagram">Instagram (usuario o enlace)<input name="instagram" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@usuario"></label>
+          <label class="field" data-f="tiktok">TikTok (usuario o enlace)<input name="tiktok" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@usuario"></label>
+          <p class="hint wide">Indica al menos Instagram o TikTok.</p>
+          <div class="group" data-f="categorias" role="group" aria-labelledby="g-cat"><div class="glabel" id="g-cat">¿Qué temas desarrollas? <span class="required" aria-hidden="true">*</span></div><span class="hint">Elige hasta 3. Para cambiar, desmarca una.</span>
+            <div class="options" data-checks="categorias"></div><span class="count" id="catCount" aria-live="polite">0 de 3 seleccionadas</span></div>
+          <div class="group" data-f="experiencia" role="radiogroup" aria-labelledby="g-exp"><div class="glabel" id="g-exp">¿Cuánto tiempo llevas creando contenido? <span class="required" aria-hidden="true">*</span></div><div class="options" data-radios="experiencia"></div></div>
+          <label class="field wide" data-f="ejemplo1">Un ejemplo de tu trabajo<input type="url" name="ejemplo1" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="Enlace a un Reel, TikTok o publicación tuya (opcional)"><span class="hint">Puede ser contenido para tu propia cuenta, no hace falta que sea para una marca. Si aún no tienes publicaciones, déjalo en blanco: tu inscripción queda guardada y podrás enviarlo después. Cópialo desde la app con "Compartir → Copiar enlace".</span></label>
+          <details class="mas wide" id="mas">
+            <summary>Cuéntanos más <span class="muted">(opcional, ayuda a encontrarte oportunidades)</span></summary>
+            <div class="fields">
+              <label class="field" data-f="ejemplo2">Otro ejemplo de trabajo<input type="url" name="ejemplo2" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="Opcional"></label>
+              <label class="field" data-f="ejemplo3">Un ejemplo más<input type="url" name="ejemplo3" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="Opcional"></label>
+              <label class="field wide" data-f="otras">Otras redes sociales<input name="otras" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="Pega los enlaces, separados por comas"></label>
+              <label class="field wide" data-f="portafolio">Enlace de portafolio<input type="url" name="portafolio" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="Opcional"></label>
+              <div class="group" data-f="formatos" role="group" aria-labelledby="g-formatos"><div class="glabel" id="g-formatos">¿Qué tipo de contenido produces?</div><div class="options" data-checks="formatos"></div></div>
+              <div class="group" data-f="marcas" role="radiogroup" aria-labelledby="g-marcas"><div class="glabel" id="g-marcas">¿Has colaborado con marcas?</div>
+                <div class="options"><label class="choice"><input type="radio" name="marcas" value="Sí"> Sí</label><label class="choice"><input type="radio" name="marcas" value="No"> No</label></div></div>
+              <label class="field wide" data-f="diferente">¿Qué te hace diferente como creador?<textarea name="diferente" maxlength="500" placeholder="Dos o tres frases bastan. Ej.: Hago recetas venezolanas en 30 segundos."></textarea><span class="count" id="chars">0 / 500 caracteres</span></label>
+              <div class="group" data-f="herramientas" role="group" aria-labelledby="g-herr"><div class="glabel" id="g-herr">¿Qué herramientas utilizas para crear?</div><div class="options" data-checks="herramientas"></div></div>
+              <div class="group" data-f="modalidades" role="group" aria-labelledby="g-mod"><div class="glabel" id="g-mod">¿Qué modalidades te interesan?</div><div class="options" data-checks="modalidades"></div></div>
+              <div class="group" data-f="remoto" role="radiogroup" aria-labelledby="g-rem"><div class="glabel" id="g-rem">¿Puedes trabajar de forma remota?</div><div class="options" data-radios="remoto"></div></div>
+              <div class="group" data-f="presencial" role="radiogroup" aria-labelledby="g-pre"><div class="glabel" id="g-pre">¿Puedes participar en actividades presenciales?</div><div class="options" data-radios="presencial"></div></div>
+              <div class="group" data-f="viajes" role="radiogroup" aria-labelledby="g-via"><div class="glabel" id="g-via">¿Puedes desplazarte a otras ciudades?</div><div class="options" data-radios="viajes"></div></div>
+              <div class="group" data-f="entrega" role="radiogroup" aria-labelledby="g-ent"><div class="glabel" id="g-ent">¿En cuánto tiempo puedes entregar una pieza sencilla?</div><div class="options" data-radios="entrega"></div></div>
+              <div class="group" data-f="origen" role="radiogroup" aria-labelledby="g-ori"><div class="glabel" id="g-ori">¿Cómo conociste VYBRA?</div><div class="options" data-radios="origen"></div></div>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section class="step" data-name="Confirmar">
+        <h2 tabindex="-1">Revisa y confirma</h2>
+        <p class="intro">Comprueba tus datos y marca las declaraciones para enviar tu inscripción.</p>
+        <h3>Tu inscripción</h3>
+        <div class="summary" id="summary"></div>
+        <div class="legal">
+          <label class="choice" data-f="veracidad"><input type="checkbox" name="veracidad"> Confirmo que la información suministrada es correcta. *</label>
+          <label class="choice" data-f="condiciones"><input type="checkbox" name="condiciones"> Acepto las condiciones de participación del casting. *</label>
+          <p class="small muted"><a href="/condiciones" target="_blank" rel="noopener">Leer las condiciones de participación</a> · <span id="vCond"></span></p>
+          <label class="choice" data-f="privacidad"><input type="checkbox" name="privacidad"> He leído el aviso de privacidad y autorizo el tratamiento necesario para evaluar mi candidatura. *</label>
+          <p class="small muted"><a href="/privacidad" target="_blank" rel="noopener">Leer el aviso de privacidad</a> · <span id="vPriv"></span></p>
+          <label class="choice" data-f="nogarantia"><input type="checkbox" name="nogarantia"> Comprendo que el registro no garantiza contratación. *</label>
+          <label class="choice"><input type="checkbox" name="novedades"> Deseo recibir novedades y convocatorias promocionales de VYBRA (opcional).</label>
+          <label class="choice solo-demo" data-f="datos_ficticios"><input type="checkbox" name="datos_ficticios"> <b>DEMO:</b> confirmo que todos los datos de esta inscripción son ficticios. *</label>
+          <p class="small muted">Aparecer en el catálogo para marcas requiere una autorización específica posterior, independiente de este formulario.</p>
+        </div>
+      </section>
+      <section class="step" data-name="Enviado">
+        <div class="success" id="bienvenida">
+          <h2 tabindex="-1" id="bienvenidaTitulo">¡Ya eres parte del OPEN CASTING de VYBRA!</h2>
+          <p>Recibimos tu inscripción. Este es tu código:</p>
+          <div class="codigo-fila"><b class="mono codigo" id="codigo"></b><button type="button" class="secondary" id="copiar">Copiar código</button><span class="small" id="copiado" role="status"></span></div>
+          <p class="small">Guárdalo: lo usaremos si necesitamos contactarte.</p>
+          <h3>¿Qué sigue?</h3>
+          <ol class="pasos-siguientes">
+            <li>El equipo de VYBRA revisa cada inscripción de forma personal.</li>
+            <li>Si tu perfil encaja con una oportunidad, te contactaremos con los datos que nos diste.</li>
+            <li>Mientras tanto, sigue creando.</li>
+          </ol>
+          <p class="aviso-unico"><b>No necesitas inscribirte de nuevo.</b> Si quieres corregir algún dato o darte de baja, escríbenos a <a href="mailto:soporte@bravahouse.agency">soporte@bravahouse.agency</a> indicando tu código.</p>
+          <p class="small muted">Inscribirte no garantiza verificación ni contratación. La inscripción es gratuita.</p>
+          <p class="small muted solo-demo">DEMO: no se envía ningún correo de confirmación.</p>
+        </div>
+        <button class="ghost solo-demo" type="button" id="restart">DEMO: registrar otro perfil ficticio</button>
+      </section>
+      <div class="alert error hidden" id="error" role="alert"></div>
+      <div class="buttons" id="nav"><button class="secondary" id="prev" type="button">Anterior</button><button class="primary" id="next" type="button">Continuar →</button></div>
+    </form>
+  </div>
+  <footer class="pie">
+    <img class="firma" src="/marca/VYBRA_07b_eslogan_oscuro.svg" alt="VYBRA · Donde el talento conecta" width="260" height="72">
+    <p class="footnote solo-demo">VYBRA · Versión de prueba (DEMO) · Solo datos ficticios · No publicada.</p>
+    <p class="footnote solo-abierto">VYBRA · Brava House Agency · <a href="/privacidad">Aviso de privacidad</a> · <a href="/condiciones">Condiciones</a> · <a href="mailto:soporte@bravahouse.agency">soporte@bravahouse.agency</a></p>
+  </footer>
+</main>
+<datalist id="dl-paises"></datalist><datalist id="dl-estados"></datalist><datalist id="dl-ciudades"></datalist>
+</body>
+</html>
