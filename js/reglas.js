@@ -3,7 +3,7 @@
 
 // Textos v1.0 aprobados por Luci y Gaby el 21/11/2026 (docs/textos-legales). La revisión del abogado sigue pendiente.
 export const VERSION_CONDICIONES = 'condiciones-1.0 (21/11/2026, aprobada por las fundadoras; revisión legal pendiente)';
-export const VERSION_PRIVACIDAD = 'privacidad-1.0 (21/11/2026, aprobada por las fundadoras; revisión legal pendiente)';
+export const VERSION_PRIVACIDAD = 'privacidad-1.1 (10/12/2026, aprobada por las fundadoras; revisión legal pendiente)';
 
 export const OPCIONES = {
   tipo: ['UGC', 'Creador con audiencia', 'Mixto', 'No estoy seguro'],
